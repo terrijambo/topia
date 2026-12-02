@@ -9,7 +9,7 @@ const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").rep
 const icon = (name) => `<svg><use href="#i-${name}"/></svg>`;
 
 /* ---------- background videos: full clips back to back, crossfaded ---------- */
-const CLIPS = ["patience", "creatine", "alarm"];
+const CLIPS = ["patience", "timingoff", "creatine", "alarm"];
 const FADE_S = 1.2;
 const portrait = matchMedia("(max-aspect-ratio: 1/1)");
 const [vidA, vidB] = bg.querySelectorAll("video");
